@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <meta charset="utf8">
+        <tile>Lớp 12A4</tile>
+    </head>
+    <body>
+        <h1 style="color: red">1. THÀNH VIÊN 1</h1>
+        <h2>Thông tin cá nhân</h2>
+        <p><b>Họ và tên:</b> Nguyễn Thuận Anh</p>
+        <p><b>Ngày sinh:</b> 09/06/2009</p>
+        <p><b>Tuổi:</b> 17</p>
+        <hr>
+        <h2>Tài năng thiên bẩm</h2>
+        <table>
+            <tr>
+                <th>Tài năng thiên bẩm</th>
+                <th>Mô tả</th>
+            </tr>
+            <tr>
+                <td>Khả năng kiểm soát bản thân</td>
+                <td>Không bị cám dỗ bởi những thú vui nhất thời.</td>
+            </tr>
+            <tr>
+                <td>Khả năng tập trung cao độ</td>
+                <td>Làm việc trong thời gian dài.</td>
+            </tr>
+        </table>
+        <hr>
+        <h2>Sở thích</h2>
+        <ul>
+            <li>Ngồi yên một chỗ</li>
+            <li>Xem phim</li>
+            <li>Đọc truyện</li>
+        </ul>
+        <hr>
+        <h2>Các tác phẩm yêu thích</h2>
+        <p>
+            <b>Phim yêu thích:</b>
+            Alice in Borderland (Phần 1)
+        <img
+            src="https://flxt.tmsimg.com/assets/p18829068_b_v8_aa.jpg"
+            alt="Alice in Borderland"
+            width="25">
+        </p>
+        <p>
+            <b>Bộ truyện yêu thích:</b>
+        One Punch Man
+        <img
+            src="https://neoapo.com/images/character/29490/ce325bdefe3396e0980a375989ae8616.png"
+            alt="Silver Fang - Bang"
+            width="25">
+        </p>
+        <hr>
+        <h2>Âm nhạc yêu thích</h2>
+        <p>
+            <b>Bài hát yêu thích gần đây:</b>
+               <img
+            src="https://placehold.co/100x100"
+            alt="Melt Bitter"
+            width="25">
+        </p>
+        <p>
+            <b>Bài hát luôn yêu thích:</b>
+        Phú Quý Bò Viên
+        <a href="https://www.youtube.com/watch?v=MHNiCwZbuZE"
+           target="_blank">Phú Quý Bò Viên</a>
+           <img
+                src="https://img.youtube.com/vi/MHNiCwZbuZE/hqdefault.jpg"
+                alt="Phú Quý Bò Viên"
+                width="25">
+        </p>
+        <hr>
+        <h2>Thông tin liên hệ</h2>
+        <p>
+        <a href="mailto:anhnguyen231112@gmail.com">mailto:anhnguyen231112@gmail.com</a>
+        </p> 
+        <hr>
+        <h2>Châm ngôn sống</h2>
+        <p>"Yesterday is history, tomorrow is a mystery, but today is a gift."</p>
+        <hr>
+        <h1 style="color: red;">THÀNH VIÊN 2</h1>
+        <hr>
+        <h2>Thông tin cá nhân</h2>
+        <p><b>Họ và tên:</b> Kim Quốc Bảo</p>
+        <p><b>Ngày:</b> 15/11/2009</p>
+        <p><b>Tuổi:</b> 17</p>
+        <hr>
+        <h2>Tài năng thiên bẩm</h2>
+        <table>
+            <tr>
+                <th>Tài năng thiên bẩm</th>
+                <th>Mô tả</th>
+            </tr>
+            <tr>
+                <td>phản kiểm soát bản thân</td>
+                <td>cám dỗ thằng không bị cám dỗ</td>
+            </tr>
+            <tr>
+                <td>Khả năng tập trung cao độ</td>
+                <td>Làm việc trong thời gian ngắn nhưng hiệu quả</td>
+            </tr>
+        </table>
+        <hr>
+        <h2>Sở thích</h2>
+        <ul>
+            <li>chơi game</li>
+            <li>lướt mạng</li>
+            <li>Đọc truyện</li>
+        </ul>
+        <hr>
+        <h2>Các tác phẩm yêu thích</h2>
+        <p>
+            <b>Truyện yêu thích của tôi</b>
+            <p>toàn chức pháp sư</p>
+        </p>
+        <p>
+            <b>Bộ truyện yêu thích:</b>
+            Đại vương tha mạng
+        </p>
+        <hr>
+        <h2>Âm nhạc yêu thích</h2>
+        <p>
+            <b>Bài hát yêu thích gần đây:</b>
+            <p>Khi em nằm bên anh</p>
+            <p>Hoang mang</p>
+        </p>
+        <p>
+            <b>Bài hát luôn yêu thích:</b>
+            Giày cao gót đỏ
+        <a href="https://youtu.be/6aJiThbRFGM?si=41ctSjLH8s37XaPt">giày cao gót đỏ</a>
+        </p>
+        <hr>
+        <h2>Thông tin liên hệ</h2>
+        <p>
+            kbao6302@gmail.com
+            <p>Facebook <a href="https://www.facebook.com/share/1EKWB3Cq4C/">https://www.facebook.com/share/1EKWB3Cq4C/</a>
+        </p> 
+        <hr>
+        <h2>Châm ngôn sống</h2>
+        <p>""</p>
+        <hr>
+        <h1 style="color: red;">THÀNH VIÊN 3</h1>
+        <h2>Thông tin cá nhân</h2>
+        <p><b>Họ và tên:</b> Trịnh Nam Dương</p>
+        <p><b>Sinh Nhật:</b> 09/06/2009</p>
+        <p><b>Tuổi:</b> 17</p>
+        <hr>
+        <h2>Tài năng thiên bẩm</h2>
+        <table>
+            <tr>
+                <th>Tài năng thiên bẩm</th>
+                <th>Mô tả</th>
+            </tr>
+            <tr>
+                <td>Khả năng kiểm soát bản thân</td>
+                <td>Không bị cám dỗ bởi những thú vui nhất thời.</td>
+            </tr>
+            <tr>
+                <td>Khả năng tập trung cao độ</td>
+                <td>Làm việc trong thời gian dài.</td>
+            </tr>
+        </table>
+        <hr>
+        <h2>Sở thích</h2>
+        <ul>
+            <li>Ngồi yên một chỗ</li>
+            <li>Xem phim</li>
+            <li>Đọc truyện</li>
+        </ul>
+        <hr>
+        <h2>Các tác phẩm yêu thích</h2>
+        <p>
+            <b>Phim yêu thích:</b>
+            Alice in Borderland (Phần 1)
+        <img
+            src="https://flxt.tmsimg.com/assets/p18829068_b_v8_aa.jpg"
+            alt="Alice in Borderland"
+            width="25">
+        </p>
+        <p>
+            <b>Bộ truyện yêu thích:</b>
+        One Punch Man
+        <img
+            src="https://neoapo.com/images/character/29490/ce325bdefe3396e0980a375989ae8616.png"
+            alt="Silver Fang - Bang"
+            width="25">
+        </p>
+        <hr>
+        <h2>Âm nhạc yêu thích</h2>
+        <p>
+            <b>Bài hát yêu thích gần đây:</b>
+               <img
+            src="https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/87/f5/88/87f5882e-e301-48b4-fb2a-83ebe17ecd7b/4522197134413.jpg/1400x1400bb.jpg"
+            alt="Melt Bitter"
+            width="25">
+        </p>
+        <p>
+            <b>Bài hát luôn yêu thích:</b>
+        Phú Quý Bò Viên
+        <a href="https://www.youtube.com/watch?v=MHNiCwZbuZE"
+           target="_blank">Phú Quý Bò Viên</a>
+           <img
+                src="https://img.youtube.com/vi/MHNiCwZbuZE/hqdefault.jpg"
+                alt="Phú Quý Bò Viên"
+                width="25">
+        </p>
+        <hr>
+        <h2>Thông tin liên hệ</h2>
+        <p>
+        <a href="mailto:anhnguyen231112@gmail.com">mailto:anhnguyen231112@gmail.com</a>
+        </p> 
+        <hr>
+        <h2>Châm ngôn sống</h2>
+        <p>"Yesterday is history, tomorrow is a mystery, but today is a gift."</p> 
+    </body>
+</html>
